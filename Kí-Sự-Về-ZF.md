@@ -1,4 +1,7 @@
 Nghe cái tên ZF đã quá quen thuộc rồi, nhưng ko nghĩ sẽ có một ngày đến với nó. Thực sự mình làm việc độc lập nên nhiều cái cho dù tìm hiểu sẽ có cái bị bỏ qua. May là nhờ vào một lần các công ty tìm thực tập viên và nhân viên chính thức để làm bên bộ phần này, mình mới có dịp bắt tay vào tìm hiểu, và cũng nghe ra được một vài "cái tên" hay sử dụng trong ngành. Ồ, hóa ra cái mà mình đang theo đuổi người ta gọi là FRONT-END, tức là làm về design, mặt ngoài của một trang web, nó sẽ liên quan đến HTML, CSS, JS, và trong đó còn phải biết một vài thủ thuật của ZF, code trong wordpress, hay người ta gọi là CMS ấy. 
+
 Bây giờ là đến ZF, mình đã nghĩ việc tự học ZF sẽ khá là đơn giản, mình ko đòi hỏi tự học mà có thể hiểu một cách chuyên sâu - cao siêu - thành thạo, mình chỉ muốn rõ cách làm việc của nó thôi, còn code thì tùy thuộc vào tư duy mỗi người, trong khi mình cũng thuộc dạng tư duy ko được tốt lắm *cười*. 
+
 Ban đầu của việc làm việc vs ZF, mình phải cài đặt nó, mình đã phải cài đi cài lại tận 2 ngày nó mới display lên screen. Nhưng mà có cái cài đi cài lại, thử cách này đến cách khác mình mới ngộ ra nhiều điều *cười*. Tiếp theo là cài phần mềm ZStudio, mình đã ngớ ngẩn trong việc cop đến 3 key vào nên nó ban đầu ko crack đc. Mình cũng chỉ là một người nghèo khổ, nên ko có tiền để xài hàng real, toàn fake thôi. 
+
 Đến bây giờ, thì mình đã chập chững vào "nghề", mọi thứ cũng đang rất mơ hồ, nhưng vẫn còn hiểu được...
